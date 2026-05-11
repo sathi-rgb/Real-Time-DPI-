@@ -1,0 +1,4 @@
+malware.test
+phishing.test
+evil.com
+bad-domain.com

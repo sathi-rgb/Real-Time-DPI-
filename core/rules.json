@@ -1,0 +1,11 @@
+{
+  "blocked_domains": [
+    "facebook.com",
+    "pubg.com",
+    "tiktok.com"
+  ],
+  "blocked_keywords": [
+    "malware",
+    "phishing"
+  ]
+}
